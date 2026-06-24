@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/indexs.css">
+    <style>
+        a{
+            height: max-content;     
+        }
+        #demo{
+            width: 50%;
+            height: auto;
+            background-image: url("assets/demo/cover.jpg");
+            background-repeat: no-repeat;
+            background-size:contain;
+            align-self: center;
+            margin-left: 25%;
+            margin-top: 2%;
+            align-items: center;
+        }
+        #demo p{
+            color:aqua;
+        }
+        td{
+            border-right: 1px solid black;
+            border-bottom: 1px solid black;
+            margin: -1px;
+        }
+        th{
+            border: 1px solid black;
+            padding: 2px;
+        }
+        table{
+            border: 2px solid red;
+        }
+        td:first-child{
+            text-align: center;
+            border-left: 1px solid black;
+        }
+        caption{
+            background-color: green;
+            color: yellow;
+            font-size: larger;
+        }
+        /* body{
+            background-image: url("assets/demo/cover.jpg");
+        } */
+        .file{
+            margin: 20px 30px;
+            height: max-content;
+        }
+        img{
+            width: 40%;
+            height: auto;
+        }
+        video{
+            width:60%;
+            height: auto;
+        }
+        nav{
+            padding-top: 0px;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            height: 50px;
+            position: sticky;
+            vertical-align: middle;
+        }
+        #home{
+            width: 50%;
+            max-height: 50px;
+            background-color: inherit;
+            -webkit-text-fill-color: orange;
+            color: orangered;
+            padding: 0px;
+            vertical-align: middle;
+        }
+        
+        h3{
+            background-color: blue;
+            text-align: center;
+            color: yellow;
+            padding: 10px;
+        }
+        #about{
+            display: block;
+            background-color: lightgreen;
+            margin-bottom: 0px;
+            margin-top: 0px;
+        }
+        #contact{
+            display: block;
+            background-color: lightblue;
+            margin-top: 0px;
+        }
+        p{
+            margin-top: 0px;
+            margin-bottom: 0px;
+            padding: 0px;
+        }
+        #ad{
+            text-align: center;
+            font-size: larger;
+            padding: 50px;
+            background-color: aqua;
+        }
+
+    </style>
+</head>
+<body>
+    <Nav>
+        <a href="" id="home"><p>Food Recipe Hub</p></a>
+        <p><a href="views/Register.php">Sign up</a>
+        <a href="views/Login.php">Login</a></p>
+    </Nav><br><br>
+    <div id="content">
+        <p id="ad">Sign up to our application to participate in food recipe sharing</p>
+        <div id="demo">
+            <a href="#">
+                <p>Demo Recipe</p>
+                <p>Only for beginners</p>
+                <p>Price: Your interest</p>
+            </a>
+        </div>
+    </div>
+    <div id="about">
+        <h3>About us</h3>
+        <p>This web site is developed to allow the multiple users to share the food recipe that are stored in the database which can be accessed 
+            by any users who visit the site by entering the food name and/or category(s). In the current state this site functions only in a single device. But 
+            it is planned to be working in multiple devices after the site and database has been uploaded in an active domain address.<br>It divides the food recipes into
+            various categories based on it's time of upload, price, visits and user's searches. Search based recommendation algorithm is used for recommending best food recipe 
+            to the user. It also includes payment integration from esewa.
+        </p>
+    </div>
+    <div id="contact">
+        <h3>Contact us at</h3>
+        <p> St. Lawrence College    Chabahil, Kathmandu <br>
+            <a href="mailto:parajuliprakash28@gmail.com">Email us</a><br>
+            <a href="https://facebook.com/prakash.parajuli.3576">Facebook</a><br>
+            <a href="tel:+9779842515667">Phone</a>
+        </p><br><br><br><br>
+    </div>
+    <script type="text/javascript">
+        document.getElementById("demo").addEventListener("click", function(e){
+            e.preventDefault();
+            document.getElementById("content").innerHTML=`
+            <h1>Recipe of Veg Momo</h1>
+            <p>Note: तपाइसँग मम पकाउने भाँडाे हुनुपर्छ। </p><br><br>
+            <table style="float:inline-start; margin:0px 100px; background-color:light-green">
+                <caption>Ingredients</caption>
+                <tr> 
+                    <th>S.No</th>
+                    <th>Ingredient</th>
+                    <th>Quantity</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Wheat flour</td>
+                    <td>100 gram</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Water</td>
+                    <td>30 ml</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Cabbage</td>
+                    <td>200 gram</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Garam Masala</td>
+                    <td>2 gram</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Salt</td>
+                    <td>2 gram</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Garlic masala</td>
+                    <td>10 gram</td>
+                </tr>
+            </table>
+            <table style="background-color: tomato">
+                <caption>Steps to prepare</caption>
+                <tr>
+                    <th>Step</th>
+                    <th>Instruction</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>First properly mix flour and water and knead the dough</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>form small momo size dallo and flatten it</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Cut cabbage into small pieces and mix all seasonings, masala, salt, oil in it to form kima</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Put the kima in momo size flattened dallas and form dumplings</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Paste some oil in the walls and floor of momo pot</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Put all dumplings gently in the pot</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>Put some additional water in bottommost section of the pot for vapour</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>Cook it in normal fire for 10-15 minutes</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>Momo dumplings are cooked</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>Make tomato ketchup for more taste</td>
+                </tr>
+            </table><br><br>
+            <div id="files" style="margin: 20px 30px; justify-content: space-around">
+                <a href="assets/demo/cover.jpg" class="file"><img src="assets/demo/cover.jpg" /></a><br><br>
+                <a href="assets/demo/demovideo.mp4" class="file"><video src="assets/demo/demovideo.mp4" controls></video></a>
+            </div>
+            `;
+        });
+    </script>
+</body>
+</html>

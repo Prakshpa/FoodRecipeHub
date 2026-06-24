@@ -1,0 +1,33 @@
+td{
+    border-right: 1px solid black;
+    border-bottom: 1px solid black;
+    margin: -1px;
+}
+th{
+    border: 1px solid black;
+    padding: 2px;
+}
+table{
+    border: 2px solid red;
+}
+td:first-child{
+    text-align: center;
+    border-left: 1px solid black;
+}
+caption{
+    background-color: green;
+    color: yellow;
+    font-size: larger;
+}
+.file{
+    margin: 20px 30px;
+    height: max-content;
+}
+video{
+    width:60%;
+    height: auto;
+}
+img{
+    width: 40%;
+    height: auto;
+}

@@ -1,0 +1,162 @@
+*,
+*::before,
+*::after{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+div#files{
+    justify-content: space-around;
+}
+legend{
+    font-size: larger;
+    color: green;
+    background-color: skyblue;
+    text-align: center;
+}
+input[placeholder]{
+    margin: -5px;
+}
+#commerce{
+    background-color: Green;
+    width: 200px;
+    border: 1 px double yellow;
+}
+h1{
+    text-align: center;
+    background-color: lightgreen;
+}
+/* body{
+    border: 1px solid black;
+} */
+#myRecipes{
+    min-width: 200px;
+}
+#tac{
+    min-width: max-content;
+}
+#form{
+    margin: 5% 25%; 
+    background-color: pink;
+}
+/* #profile{
+    width: 1000px;
+    border: 1px solid black;
+}
+#forProfile{
+    border: 1px solid black;
+} */
+#editP{
+    width: 500px;
+    height: 200px;
+    float: left;
+}
+a{
+    margin: 5px 20px;
+    padding: 20px 40px;
+    text-decoration: none;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+nav{
+    width: 100%;
+}
+#submit, input[type="reset"]{
+    background-color: aqua;
+    color: red;
+    border: orange;
+    font-size: 16px;
+    width: 70px;
+    height: 28px;
+    border-radius: 10px;
+    border: 1px solid yellowgreen;
+}
+
+#submit, input[type=reset]{
+    margin-left: 25%;
+    color: green;
+    background-color: aquamarine;
+}
+.req, .error{
+    color: red;
+    font-size: smaller;
+}
+#step, #iL td{
+    width: max-content;
+    max-width: 1000px;
+}
+td+td{
+    min-width: 100px;
+}
+table th{
+    background-color: darkblue;
+    color: white;
+    border-right: 1px solid yellow;
+    border-bottom: 1px solid yellow;
+}
+th:last-child, td:last-child{
+    border-right:0;
+}
+tr:last-child td{
+    border-bottom: 0px;
+}
+tr>td{
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+    border-bottom: 1px solid black;
+    border-top: 0;
+}
+tr>th{
+    border-left: 1px solid yellow;
+}
+#files *{
+    max-width: 500px;
+    width: max-content;
+    height: auto;
+}
+a>img{
+    width: 100px;
+    height: 90px;
+}
+td>a>img{
+    width: 50px;
+    height: 50px;
+}
+#forProfile{
+    width: 300px;
+    height: 500px;
+}
+/* #addAdmin{
+    display: none;
+} */
+.deleteIcon{
+    width: 20px;
+    /* height: 20px; */
+}
+.icon{
+    width: 20px;
+}
+td img{
+    width: 40px;
+    height: 40px;
+    border-radius: 40px;
+}
+input[type=text], #pass{
+    width: max-content;
+    max-width: 500px;
+    font-size: large;
+    min-height: 20px;
+    margin: -1px;
+}
+tr td+td{
+    padding-left: 5px;
+}
+table{
+    margin: 0px;
+    border: 1px solid black;
+}
+tr, td, th{
+    margin: 0px;
+    border: 1px solid black;
+}
